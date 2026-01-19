@@ -1,0 +1,41 @@
+src/
+├── domain/                  # 🔹 Entidades puras (modelos / reglas de negocio)
+│   ├── User.ts              # Clase User con validaciones y métodos
+│   └── Project.ts           # Clase Project con reglas de negocio
+│
+├── application/             # 🔹 Casos de uso (orquestan entidades)
+│   ├── auth/
+│   │   └── loginUser.ts     # Función que maneja login usando entidades
+│   └── projects/
+│       └── createProject.ts # Función que crea proyectos usando reglas de dominio
+│
+├── infrastructure/          # 🔹 Servicios externos, APIs, persistencia
+│   ├── api.ts               # Configuración general de llamadas HTTP
+│   ├── authService.ts       # Login/logout con backend
+│   └── storageService.ts    # localStorage/sessionStorage u otros
+│
+├── presentation/            # 🔹 UI / Interfaz
+│   ├── components/          # Componentes reutilizables
+│   │   ├── Navbar.tsx
+│   │   └── Sidebar.tsx
+│   ├── pages/               # Páginas completas
+│   │   ├── Dashboard.tsx
+│   │   ├── Login.tsx
+│   │   └── NotFound.tsx
+│   ├── hooks/               # Hooks personalizados
+│   │   └── useAuth.ts       # Lógica de login/estado local
+│   └── routes/              # Rutas de la app
+│       └── AppRoutes.tsx
+│
+├── app/                     # 🔹 Redux: store + slices
+│   ├── store.ts             # Configura store principal y combineReducers
+│   └── slices/              # Cada slice es un "pedazo de estado"
+│       ├── userSlice.ts     # Estado de usuario
+│       ├── projectSlice.ts  # Estado de proyectos
+│       └── settingsSlice.ts # Preferencias, theme, etc.
+│
+├── theme/                   # 🔹 Chakra UI theme (dark + púrpura)
+│   └── index.ts
+│
+├── App.tsx                   # Punto central de la app (carga layout + rutas)
+└── main.tsx                  # Punto de entrada (render React + Redux + Chakra + Router)

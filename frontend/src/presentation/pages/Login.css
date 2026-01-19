@@ -1,0 +1,32 @@
+
+#Login-container{
+    background-color: #0c0018;
+    background-image: url('../../assets/5063184.jpg');
+    background-size: cover;
+    /* ajusta tamaño */
+    background-position: center;
+    /* centra la imagen */
+    background-repeat: no-repeat;
+    /* evita repetir */
+    background-blend-mode: color;
+
+}
+
+.Login{
+    width: 450px;
+
+    background-color: black;
+    border-radius: 20px;
+    box-shadow: rgba(95, 2, 201, 0.24) 2px 2px 15px;
+}
+
+.input-login {
+
+}
+
+.input-login:focus-visible {
+
+    outline-width: 0px !important;
+    outline-color: #3f0080 !important;
+    border-color: #3f0080 !important;
+}
