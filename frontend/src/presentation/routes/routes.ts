@@ -3,6 +3,7 @@ import type { RouteObject } from "react-router-dom";
 import PrivateRoutes from "./PrivateRoutes";
 import { PanelLayout } from "../components/PanelLayout";
 import { Dashboard } from "../pages/Dashboard";
+import Services from "../pages/services/Services";
 
 
 
@@ -23,7 +24,15 @@ import { Dashboard } from "../pages/Dashboard";
                     {path: "", Component: Dashboard}
                    
                  ],
-            }
+            },
+            {
+                 path: "/services",
+                 Component: PanelLayout,
+                 children: [
+                    {path: "", Component: Services}
+                   
+                 ],
+            },
 
         ]
     }

@@ -2,6 +2,7 @@ from django.db import models
 import uuid
 
 from subcategories.models import SubCategory
+from configurations.models import IdeServices
 
 class Layer(models.Model):
     id = models.UUIDField(primary_key=True, default=uuid.uuid4, editable=False)
@@ -29,6 +30,15 @@ class Layer(models.Model):
     order = models.IntegerField(default=0, verbose_name="Orden")
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
+
+    ide_services = models.ForeignKey(
+        IdeServices,
+        on_delete=models.SET_NULL,  # Si se borra la IDEServices, el layer NO se borra
+        null=True,
+        blank=True,
+        related_name="layers",
+        verbose_name="Ideservices"
+    )
 
     class Meta:
         verbose_name = "Layer"

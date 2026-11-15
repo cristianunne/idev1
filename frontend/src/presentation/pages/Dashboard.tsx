@@ -2,7 +2,6 @@ import { Box, Text } from "@chakra-ui/react";
 
 
 
-import { PanelLayout } from "../components/PanelLayout";
 import { ContentLayout } from "../components/ContentLayout";
 
 export const Dashboard = () => {

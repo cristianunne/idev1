@@ -42,9 +42,12 @@ export const sidebarItems : SidebarItem[] = [
         }]
     },
     {
-        label: "proyectos",
+        label: "Servicios",
         icon: FiGrid,
-        children: []
+        children: [{
+             label: "Servicios",
+            path: "/services"
+        }]
     }
 
 ]
